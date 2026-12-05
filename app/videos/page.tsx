@@ -10,6 +10,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "landlord-entry",
+    title: "Can your landlord just walk in?",
+    description:
+      "In BC and Ontario, a landlord needs 24 hours' written notice and a proper reason to enter — repairs, showing the unit, or an inspection. The exception is a real emergency. If they walk in without notice, you can dispute it.",
+    duration: "0:43",
+    src: "/videos/landlord-entry.mp4",
+    poster: "/videos/landlord-entry-poster.jpg",
+    ctaHref: "/checker",
+    ctaLabel: "Try the rights checker",
+  },
+  {
     slug: "bc-rent-increase-2026",
     title: "BC rent increases: 3 things to check before you pay",
     description:
