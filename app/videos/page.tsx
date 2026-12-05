@@ -10,6 +10,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "raising-rent-landlord",
+    title: "Raising the rent? Go over the limit and it doesn't count",
+    description:
+      "In BC, the maximum for 2026 is 2.3 percent — once every 12 months, with three full months' notice on the official RTB-7 form. In Ontario, the guideline is 2.1 percent, with 90 days' notice on an N1 — though newer units, first occupied after November 2018, are exempt from the cap. Ask for more than you're allowed, and your tenant can dispute it — and pay the old rent until you do it properly.",
+    duration: "0:45",
+    src: "/videos/raising-rent-landlord.mp4",
+    poster: "/videos/raising-rent-landlord-poster.jpg",
+    ctaHref: "/calculator",
+    ctaLabel: "Check your number",
+  },
+  {
     slug: "first-apartment",
     title: "First apartment? 3 things to check before you sign",
     description:

@@ -64,6 +64,32 @@ export default function CalculatorPage({
       >
         <CalculatorLoader searchParams={searchParams} />
       </Suspense>
+      <section className="mx-auto max-w-5xl px-4 pb-10 sm:px-6">
+        <div className="rounded-2xl border border-line bg-white p-5 sm:p-6">
+          <h2 className="font-display text-2xl font-bold tracking-tight text-navy">
+            Landlords: watch — raising the rent the legal way
+          </h2>
+          <div className="mx-auto mt-5 w-full max-w-[300px]">
+            <VideoPlayer
+              src="/videos/raising-rent-landlord.mp4"
+              poster="/videos/raising-rent-landlord-poster.jpg"
+              label="Video: Raising the rent on your tenant? Go over the legal limit and the increase doesn't count"
+            />
+          </div>
+          <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+            Over the cap or short on notice, and the increase doesn&apos;t
+            count — your tenant can dispute it and pay the old rent.
+          </p>
+          <p className="mt-2 text-sm">
+            <Link
+              href="/videos"
+              className="font-bold text-accent-dark underline underline-offset-2 hover:text-navy"
+            >
+              See all videos →
+            </Link>
+          </p>
+        </div>
+      </section>
     </>
   );
 }
