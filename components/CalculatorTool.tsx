@@ -8,6 +8,7 @@ import {
   PROVINCES,
   type NoticeGiven,
   type ProvinceId,
+  type Role,
 } from "@/lib/provinces";
 
 export function CalculatorTool({
@@ -16,6 +17,7 @@ export function CalculatorTool({
   initialProvince: ProvinceId;
 }) {
   const [province, setProvince] = useState<ProvinceId>(initialProvince);
+  const [role, setRole] = useState<Role>("tenant");
   const [currentRent, setCurrentRent] = useState("1800");
   const [proposedRent, setProposedRent] = useState("1950");
   const [year, setYear] = useState<2026 | 2027>(2026);
@@ -42,13 +44,35 @@ export function CalculatorTool({
         Rent-increase calculator
       </h1>
       <p className="mt-2 max-w-2xl text-muted">
-        Enter your rent and what your landlord is asking. It checks the amount
-        against your province&apos;s published limit — and whether the notice
-        was long enough.
+        {role === "tenant"
+          ? "Enter the current rent and the increase you've been asked to pay. It checks the amount against your province's published limit — and whether the notice was long enough."
+          : "Enter the current rent and the increase you plan to give. It checks the amount against your province's published limit — and whether the notice is long enough."}
       </p>
 
       <div className="mt-8 rounded-2xl border border-line bg-white p-5 sm:p-6">
         <ProvincePicker value={province} onChange={setProvince} />
+        <div className="mt-5">
+          <span className="mb-2 block text-[13px] font-bold text-muted">
+            Are you a tenant or a landlord?
+          </span>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Your role">
+            {(["tenant", "landlord"] as Role[]).map((r) => (
+              <button
+                key={r}
+                type="button"
+                onClick={() => setRole(r)}
+                aria-pressed={role === r}
+                className={`cursor-pointer rounded-full border px-4 py-2 text-sm font-semibold capitalize transition-colors ${
+                  role === r
+                    ? "border-navy bg-navy text-white"
+                    : "border-line bg-white text-ink hover:border-navy"
+                }`}
+              >
+                {r}
+              </button>
+            ))}
+          </div>
+        </div>
         <div className="mt-6 grid gap-5 sm:grid-cols-2">
           <div>
             <label htmlFor="current-rent" className="mb-1.5 block text-[13px] font-bold text-muted">
@@ -115,7 +139,7 @@ export function CalculatorTool({
           onClick={onCheck}
           className="mt-6 cursor-pointer rounded-full bg-navy px-6 py-3 text-[15px] font-bold text-white hover:bg-navy-dark"
         >
-          Check my increase
+          Check this increase
         </button>
 
         {result && (
@@ -132,15 +156,22 @@ export function CalculatorTool({
                 <strong className="text-lg">Looks lawful.</strong>{" "}
                 {result.pct.toFixed(1)}% is within the {prov.name} {year}{" "}
                 limit of {result.cap}% — the maximum legal rent is{" "}
-                {formatMoney(result.maxRent)} a month. Still check: rent can
-                only go up once every 12 months, and the notice must be on the
-                right form ({prov.rentNoticeForm}).
+                {formatMoney(result.maxRent)} a month.{" "}
+                {role === "tenant"
+                  ? "Still check: rent can only go up once every 12 months, and the notice must be on the right form (" +
+                    prov.rentNoticeForm +
+                    ")."
+                  : "Still check: rent can only go up once every 12 months, and the increase must be served on the right form (" +
+                    prov.rentNoticeForm +
+                    ") with full notice."}
               </p>
             ) : (
               <div className="text-[15px] leading-relaxed text-red-900">
                 <p>
                   <strong className="text-lg">
-                    This increase looks too high
+                    {role === "tenant"
+                      ? "This increase looks too high"
+                      : "This increase is over the limit"}
                     {!result.noticeOk ? " — and the notice is short" : ""}.
                   </strong>
                 </p>
@@ -165,8 +196,13 @@ export function CalculatorTool({
                   </p>
                 )}
                 <p className="mt-2">
-                  Next step: don&apos;t just pay the extra. Keep the notice,
-                  and dispute it at the {prov.tribunal}.
+                  {role === "tenant"
+                    ? "Next step: don't just pay the extra. Keep the notice, and dispute it at the " +
+                      prov.tribunal +
+                      "."
+                    : "Next step: lower the increase to the maximum legal rent and serve it on " +
+                      prov.rentNoticeForm +
+                      " with full notice."}
                 </p>
               </div>
             )}

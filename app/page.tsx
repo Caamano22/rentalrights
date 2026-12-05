@@ -4,6 +4,8 @@ import { UpgradeButton } from "@/components/UpgradeButton";
 import {
   IconCalculator,
   IconChecklist,
+  IconEviction,
+  IconLease,
   IconLetter,
   IconShield,
   SituationIcon,
@@ -21,13 +23,31 @@ const TOOLS = [
     href: "/calculator",
     icon: <IconCalculator className="h-6 w-6" />,
     title: "Rent-increase calculator",
-    body: "Enter your rent and what your landlord is asking. It checks the amount against your province's published limit.",
+    body: "Enter the current rent and the proposed increase. It checks the amount against your province's published limit — for tenants and landlords.",
+  },
+  {
+    href: "/notice-letter",
+    icon: <IconEviction className="h-6 w-6" />,
+    title: "Notice-letter generator",
+    body: "Landlords: draft an end-of-tenancy notice with the right form number, dates and deadlines — unpaid rent, cause, own use, demolition and more.",
   },
   {
     href: "/letter",
     icon: <IconLetter className="h-6 w-6" />,
     title: "Repair-request letter",
     body: "Fill in the blanks. Get a dated letter you can send your landlord — the paper trail matters if this ever reaches the tribunal.",
+  },
+  {
+    href: "/landlord-checklist",
+    icon: <IconChecklist className="h-6 w-6" />,
+    title: "Landlord move-in / move-out checklist",
+    body: "Everything to do when a tenant moves in and out — inspections, deposits, keys and alarms, in order.",
+  },
+  {
+    href: "/inspection-report",
+    icon: <IconLease className="h-6 w-6" />,
+    title: "Condition inspection report",
+    body: "The move-in and move-out walkthrough, room by room. Rate every item, record meters, keys and alarms, and both sides sign it.",
   },
   {
     href: "/checklist",
@@ -141,6 +161,9 @@ const PRICING = [
       "Rent-increase calculator",
       "Repair-request letter",
       "First-time renter checklist",
+      "Notice-letter generator",
+      "Landlord move-in / move-out checklist",
+      "Condition inspection report",
     ],
     cta: null as string | null,
   },
@@ -186,8 +209,9 @@ export default function Home() {
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
             rentalrights.ca turns tenancy rules into plain language and
-            practical next steps — for tenants and landlords. Free to use.
-            No account, no sign-up.
+            practical next steps — for tenants checking a notice, and
+            landlords serving one correctly. Free to use. No account, no
+            sign-up.
           </p>
           <div className="mt-8">
             <HeroPicker />
@@ -224,8 +248,9 @@ export default function Home() {
           The tools
         </h2>
         <p className="mt-2 max-w-2xl text-muted">
-          Four free tools. Each one answers a question people actually ask
-          when they&apos;re already in a dispute.
+          Seven free tools — for tenants, for landlords, and for both sides
+          together. Each one answers a question people actually ask when
+          they&apos;re already in a dispute.
         </p>
         <div className="mt-8 grid gap-4 sm:grid-cols-2">
           {TOOLS.map((t) => (

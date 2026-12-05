@@ -14,6 +14,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/calculator", priority: 0.8, changeFrequency: "monthly" },
     { path: "/letter", priority: 0.8, changeFrequency: "monthly" },
     { path: "/checklist", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/notice-letter", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/landlord-checklist", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/inspection-report", priority: 0.8, changeFrequency: "monthly" },
   ];
 
   return routes.map(({ path, priority, changeFrequency }) => ({

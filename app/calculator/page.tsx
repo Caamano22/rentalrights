@@ -6,7 +6,7 @@ import type { ProvinceId } from "@/lib/provinces";
 export const metadata: Metadata = {
   title: "Rent-increase calculator — rentalrights.ca",
   description:
-    "Enter your rent and what your landlord is asking. It checks the amount against your province's published rent-increase limit and whether the notice was long enough. Free. General information, not legal advice.",
+    "Check a rent increase against your province's published limit — as a tenant checking what you've been asked to pay, or as a landlord checking what you plan to charge. Free. General information, not legal advice.",
 };
 
 async function CalculatorLoader({
