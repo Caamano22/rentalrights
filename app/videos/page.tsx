@@ -10,6 +10,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "unpaid-rent-notice",
+    title: "Tenant hasn't paid the rent? Serve the right notice",
+    description:
+      "Don't change the locks — that can cost you the eviction. In BC, unpaid rent is a 10-day notice on Form RTB-30, and the tenant has 5 days to pay in full or dispute it. In Ontario it's a 14-day N4 notice, and paying in full voids it. A wrong form, wrong dates, or wrong service can make the notice invalid.",
+    duration: "0:43",
+    src: "/videos/unpaid-rent-notice.mp4",
+    poster: "/videos/unpaid-rent-notice-poster.jpg",
+    ctaHref: "/notice-letter",
+    ctaLabel: "Build the notice",
+  },
+  {
     slug: "landlord-entry",
     title: "Can your landlord just walk in?",
     description:
