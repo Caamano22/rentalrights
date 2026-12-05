@@ -10,6 +10,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "first-apartment",
+    title: "First apartment? 3 things to check before you sign",
+    description:
+      "One: the deposit. In BC, your landlord can ask for at most half a month's rent as a damage deposit. In Ontario, a damage deposit isn't allowed at all — just last month's rent. Two: get the lease in writing, and read what's included — heat, parking, laundry. Three: walk through the unit and take photos of every mark and scuff before you move a thing in. That's your proof when you move out.",
+    duration: "0:37",
+    src: "/videos/first-apartment.mp4",
+    poster: "/videos/first-apartment-poster.jpg",
+    ctaHref: "/checklist",
+    ctaLabel: "Run the checklist",
+  },
+  {
     slug: "move-in-inspection",
     title: "New tenant moving in? Do the walkthrough",
     description:
