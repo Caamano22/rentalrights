@@ -1,0 +1,77 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { VideoPlayer } from "@/components/VideoPlayer";
+
+export const metadata: Metadata = {
+  title: "Videos — rentalrights.ca",
+  description:
+    "Short videos that explain your tenancy rights in plain language — BC and Ontario. Watch a rule in under a minute, then use the tool it points to. General information, not legal advice.",
+};
+
+const VIDEOS = [
+  {
+    slug: "bc-rent-increase-2026",
+    title: "BC rent increases: 3 things to check before you pay",
+    description:
+      "In BC a rent increase is capped at 2.3% for 2026, can happen only once every 12 months, and needs 3 full months' notice on the RTB-7 form. If any of those is wrong, the increase isn't valid.",
+    duration: "0:36",
+    src: "/videos/bc-rent-increase-2026.mp4",
+    poster: "/videos/bc-rent-increase-2026-poster.jpg",
+    ctaHref: "/calculator",
+    ctaLabel: "Try the rent-increase calculator",
+  },
+];
+
+export default function VideosPage() {
+  return (
+    <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+      <h1 className="font-display text-4xl font-bold tracking-tight text-navy">
+        Videos
+      </h1>
+      <p className="mt-2 max-w-2xl text-muted">
+        Short videos that explain your rights in plain language. New ones
+        are added here first.
+      </p>
+      <div className="mt-8 grid gap-4">
+        {VIDEOS.map((v) => (
+          <article
+            key={v.slug}
+            className="rounded-2xl border border-line bg-white p-5 sm:p-6"
+          >
+            <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
+              <div className="mx-auto w-full max-w-[260px] shrink-0 sm:mx-0">
+                <VideoPlayer
+                  src={v.src}
+                  poster={v.poster}
+                  label={`Video: ${v.title}`}
+                />
+              </div>
+              <div>
+                <p className="text-[13px] font-bold uppercase tracking-[0.12em] text-accent-dark">
+                  {v.duration}
+                </p>
+                <h2 className="mt-2 text-xl font-bold text-navy">
+                  {v.title}
+                </h2>
+                <p className="mt-2 text-[15px] leading-relaxed text-muted">
+                  {v.description}
+                </p>
+                <p className="mt-4 text-sm">
+                  <Link
+                    href={v.ctaHref}
+                    className="font-bold text-accent-dark underline underline-offset-2 hover:text-navy"
+                  >
+                    {v.ctaLabel} →
+                  </Link>
+                </p>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+      <p className="mt-6 text-sm text-muted">
+        General information only, not legal advice.
+      </p>
+    </div>
+  );
+}

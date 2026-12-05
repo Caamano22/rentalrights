@@ -1,6 +1,8 @@
 import { Suspense } from "react";
+import Link from "next/link";
 import type { Metadata } from "next";
 import { CalculatorTool } from "@/components/CalculatorTool";
+import { VideoPlayer } from "@/components/VideoPlayer";
 import type { ProvinceId } from "@/lib/provinces";
 
 export const metadata: Metadata = {
@@ -26,14 +28,42 @@ export default function CalculatorPage({
   searchParams: Promise<{ province?: string }>;
 }) {
   return (
-    <Suspense
-      fallback={
-        <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
-          <p className="text-muted">Loading the calculator…</p>
+    <>
+      <section className="mx-auto max-w-5xl px-4 pt-10 sm:px-6">
+        <div className="rounded-2xl border border-line bg-white p-5 sm:p-6">
+          <h2 className="font-display text-2xl font-bold tracking-tight text-navy">
+            Watch: BC rent increases in 36 seconds
+          </h2>
+          <div className="mx-auto mt-5 w-full max-w-[300px]">
+            <VideoPlayer
+              src="/videos/bc-rent-increase-2026.mp4"
+              poster="/videos/bc-rent-increase-2026-poster.jpg"
+              label="Video: BC rent increases — 3 things to check before you pay"
+            />
+          </div>
+          <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+            Three things to check before you pay a rent increase in BC — the
+            amount, the timing, and the notice.
+          </p>
+          <p className="mt-2 text-sm">
+            <Link
+              href="/videos"
+              className="font-bold text-accent-dark underline underline-offset-2 hover:text-navy"
+            >
+              See all videos →
+            </Link>
+          </p>
         </div>
-      }
-    >
-      <CalculatorLoader searchParams={searchParams} />
-    </Suspense>
+      </section>
+      <Suspense
+        fallback={
+          <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+            <p className="text-muted">Loading the calculator…</p>
+          </div>
+        }
+      >
+        <CalculatorLoader searchParams={searchParams} />
+      </Suspense>
+    </>
   );
 }

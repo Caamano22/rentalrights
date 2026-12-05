@@ -113,6 +113,15 @@ export function IconChecklist({ className = "" }: { className?: string }) {
   );
 }
 
+export function IconPlay({ className = "" }: { className?: string }) {
+  return (
+    <svg {...base} className={className}>
+      <circle cx="12" cy="12" r="10" />
+      <polygon points="10 8 16 12 10 16 10 8" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
 export function IconArrowRight({ className = "" }: { className?: string }) {
   return (
     <svg {...base} className={className}>

@@ -7,6 +7,7 @@ import {
   IconEviction,
   IconLease,
   IconLetter,
+  IconPlay,
   IconShield,
   SituationIcon,
 } from "@/components/icons";
@@ -54,6 +55,12 @@ const TOOLS = [
     icon: <IconChecklist className="h-6 w-6" />,
     title: "First-time renter checklist",
     body: "Everything to check before you sign, in order — from viewing the unit to keeping your records in writing.",
+  },
+  {
+    href: "/videos",
+    icon: <IconPlay className="h-6 w-6" />,
+    title: "Videos",
+    body: "Short explainers on renters' and landlords' rights — watch a rule in under a minute, then use the tool it points to.",
   },
 ];
 
@@ -248,9 +255,9 @@ export default function Home() {
           The tools
         </h2>
         <p className="mt-2 max-w-2xl text-muted">
-          Seven free tools — for tenants, for landlords, and for both sides
-          together. Each one answers a question people actually ask when
-          they&apos;re already in a dispute.
+          Eight free tools and videos — for tenants, for landlords, and for
+          both sides together. Each one answers a question people actually
+          ask when they&apos;re already in a dispute.
         </p>
         <div className="mt-8 grid gap-4 sm:grid-cols-2">
           {TOOLS.map((t) => (

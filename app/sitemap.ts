@@ -8,7 +8,12 @@ const SITE_URL = "https://rentalrights.ca";
 const LAST_MODIFIED = "2026-12-04";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes: Array<{ path: string; priority: number; changeFrequency: "weekly" | "monthly" }> = [
+  const routes: Array<{
+    path: string;
+    priority: number;
+    changeFrequency: "weekly" | "monthly";
+    lastModified?: string;
+  }> = [
     { path: "", priority: 1, changeFrequency: "weekly" },
     { path: "/checker", priority: 0.8, changeFrequency: "monthly" },
     { path: "/calculator", priority: 0.8, changeFrequency: "monthly" },
@@ -17,11 +22,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/notice-letter", priority: 0.8, changeFrequency: "monthly" },
     { path: "/landlord-checklist", priority: 0.8, changeFrequency: "monthly" },
     { path: "/inspection-report", priority: 0.8, changeFrequency: "monthly" },
+    {
+      path: "/videos",
+      priority: 0.8,
+      changeFrequency: "monthly",
+      lastModified: "2026-12-05",
+    },
   ];
 
-  return routes.map(({ path, priority, changeFrequency }) => ({
+  return routes.map(({ path, priority, changeFrequency, lastModified }) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: LAST_MODIFIED,
+    lastModified: lastModified ?? LAST_MODIFIED,
     changeFrequency,
     priority,
   }));
