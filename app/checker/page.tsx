@@ -81,6 +81,32 @@ export default function CheckerPage({
       >
         <CheckerLoader searchParams={searchParams} />
       </Suspense>
+      <section className="mx-auto max-w-5xl px-4 pb-10 sm:px-6">
+        <div className="rounded-2xl border border-line bg-white p-5 sm:p-6">
+          <h2 className="font-display text-2xl font-bold tracking-tight text-navy">
+            Landlords: watch — damage, wear and tear, and pets
+          </h2>
+          <div className="mx-auto mt-5 w-full max-w-[300px]">
+            <VideoPlayer
+              src="/videos/tenant-damage-pets.mp4"
+              poster="/videos/tenant-damage-pets-poster.jpg"
+              label="Video: Tenant damage and pets — who pays?"
+            />
+          </div>
+          <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+            Wear and tear is your cost. Real damage is the tenant&apos;s —
+            if you have the inspection and photos to prove it.
+          </p>
+          <p className="mt-2 text-sm">
+            <Link
+              href="/videos"
+              className="font-bold text-accent-dark underline underline-offset-2 hover:text-navy"
+            >
+              See all videos →
+            </Link>
+          </p>
+        </div>
+      </section>
     </>
   );
 }

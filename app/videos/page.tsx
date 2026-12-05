@@ -10,6 +10,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "tenant-damage-pets",
+    title: "Tenant damage and pets: who pays?",
+    description:
+      "Ordinary wear and tear is on you, the landlord, in both provinces. Real damage is on the tenant — but you need proof: the move-in inspection and photos. In BC, you can claim against the damage or pet deposit, or apply to the RTB. In Ontario there's no damage deposit at all — you apply to the LTB. And pets? In BC you can say no, or charge a pet deposit. In Ontario, a no-pets clause is void — you can't enforce it.",
+    duration: "0:44",
+    src: "/videos/tenant-damage-pets.mp4",
+    poster: "/videos/tenant-damage-pets-poster.jpg",
+    ctaHref: "/checker",
+    ctaLabel: "Check your situation",
+  },
+  {
     slug: "landlords-own-use",
     title: "Need your place back for yourself or family?",
     description:
