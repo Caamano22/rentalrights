@@ -10,6 +10,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "repair-request",
+    title: "Landlord ignoring that leak? Put it in writing",
+    description:
+      "In BC and Ontario, your landlord has to keep your place in good repair. Write down what's broken and when it started, ask for it to be fixed, and keep a copy with photos. If they still don't act, you can apply to the tenancy board — the RTB in BC, the LTB in Ontario — for an order that the repairs get done.",
+    duration: "0:38",
+    src: "/videos/repair-request.mp4",
+    poster: "/videos/repair-request-poster.jpg",
+    ctaHref: "/letter",
+    ctaLabel: "Write the letter",
+  },
+  {
     slug: "unpaid-rent-notice",
     title: "Tenant hasn't paid the rent? Serve the right notice",
     description:
