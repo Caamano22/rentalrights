@@ -10,6 +10,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "landlords-own-use",
+    title: "Need your place back for yourself or family?",
+    description:
+      "In BC, ending a tenancy for landlord's use takes three months' notice, served through the RTB portal, and you owe your tenant one month's rent as compensation. In Ontario, it's the N12: 60 days' notice, and one month's compensation. Either way, it has to be genuine — you or your family must actually move in. Serve it wrong, and your tenant can dispute it and stay.",
+    duration: "0:39",
+    src: "/videos/landlords-own-use.mp4",
+    poster: "/videos/landlords-own-use-poster.jpg",
+    ctaHref: "/notice-letter",
+    ctaLabel: "Generate your notice",
+  },
+  {
     slug: "raising-rent-landlord",
     title: "Raising the rent? Go over the limit and it doesn't count",
     description:
