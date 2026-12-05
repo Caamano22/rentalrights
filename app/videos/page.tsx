@@ -10,6 +10,17 @@ export const metadata: Metadata = {
 
 const VIDEOS = [
   {
+    slug: "move-in-inspection",
+    title: "New tenant moving in? Do the walkthrough",
+    description:
+      "In BC, a move-in inspection isn't optional. You and your tenant go through the unit together, note every scratch and scuff, and both sign the report. Skip it, and you may lose the right to claim against the damage deposit when they move out. In Ontario, an inspection isn't required — but do one anyway. It's the only proof of what the place looked like on day one.",
+    duration: "0:34",
+    src: "/videos/move-in-inspection.mp4",
+    poster: "/videos/move-in-inspection-poster.jpg",
+    ctaHref: "/inspection-report",
+    ctaLabel: "Do the inspection report",
+  },
+  {
     slug: "repair-request",
     title: "Landlord ignoring that leak? Put it in writing",
     description:
