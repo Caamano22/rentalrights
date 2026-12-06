@@ -43,6 +43,9 @@ export function Footer() {
           answer, Geddit has the deep answers.
         </p>
         <p className="mt-6 text-xs text-muted">
+          RentalRights is a Caamo Labs project.
+        </p>
+        <p className="mt-2 text-xs text-muted">
           © 2026 rentalrights.ca — Know your rights. Know your next step.
         </p>
       </div>
