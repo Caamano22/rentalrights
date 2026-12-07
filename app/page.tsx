@@ -168,6 +168,16 @@ const GUIDES = [
     title: "Damage deposits in BC and Ontario",
     body: "What landlords can and can't charge at move-in — in BC a security deposit of at most half a month's rent plus up to half a month more as a pet deposit, in Ontario no damage deposit at all, just a last month's rent deposit — and how the move-in inspection decides claims when the tenancy ends.",
   },
+  {
+    href: "/landlord-entry-rules",
+    title: "Landlord entry rules in BC and Ontario",
+    body: "When a landlord can come in and when they can't — 24 hours' written notice in both provinces, a reasonable time in BC and 8 a.m. to 8 p.m. in Ontario, emergencies excepted — and what happens when a landlord just walks in.",
+  },
+  {
+    href: "/tenant-not-paying-rent",
+    title: "When a tenant stops paying rent",
+    body: "The unpaid-rent notice process for landlords, step by step — BC's 10-day notice (RTB-30) with its 5-day window to pay or dispute, Ontario's Form N4 with a termination date at least 14 days out — plus the mistakes that void a notice.",
+  },
 ];
 
 const PRICING = [

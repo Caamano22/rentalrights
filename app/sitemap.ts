@@ -46,6 +46,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       lastModified: "2026-12-06",
     },
+    {
+      path: "/landlord-entry-rules",
+      priority: 0.7,
+      changeFrequency: "monthly",
+      lastModified: "2026-12-07",
+    },
+    {
+      path: "/tenant-not-paying-rent",
+      priority: 0.7,
+      changeFrequency: "monthly",
+      lastModified: "2026-12-07",
+    },
   ];
 
   return routes.map(({ path, priority, changeFrequency, lastModified }) => ({
