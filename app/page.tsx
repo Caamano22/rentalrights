@@ -163,6 +163,11 @@ const GUIDES = [
     title: "Rent increases by province",
     body: "The 2026 and 2027 limits for BC and Ontario, the notice each province requires — RTB-7 with three full months in BC, Form N1 with 90 days in Ontario — and what the maximum increase looks like in dollars on a $2,000 rent.",
   },
+  {
+    href: "/damage-deposit-rules",
+    title: "Damage deposits in BC and Ontario",
+    body: "What landlords can and can't charge at move-in — in BC a security deposit of at most half a month's rent plus up to half a month more as a pet deposit, in Ontario no damage deposit at all, just a last month's rent deposit — and how the move-in inspection decides claims when the tenancy ends.",
+  },
 ];
 
 const PRICING = [

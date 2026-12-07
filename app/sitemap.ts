@@ -34,6 +34,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       lastModified: "2026-12-06",
     },
+    {
+      path: "/damage-deposit-rules",
+      priority: 0.7,
+      changeFrequency: "monthly",
+      lastModified: "2026-12-06",
+    },
   ];
 
   return routes.map(({ path, priority, changeFrequency, lastModified }) => ({
