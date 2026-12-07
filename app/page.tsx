@@ -186,6 +186,7 @@ const PRICING = [
       "Condition inspection report",
     ],
     cta: null as string | null,
+    href: null as string | null,
   },
   {
     name: "Document pack",
@@ -199,6 +200,7 @@ const PRICING = [
       "Province-specific wording",
     ],
     cta: "Get the document pack",
+    href: "/document-pack",
   },
   {
     name: "Lease review",
@@ -212,6 +214,7 @@ const PRICING = [
       "48-hour turnaround",
     ],
     cta: "Get a lease review",
+    href: null as string | null,
   },
 ];
 
@@ -497,7 +500,14 @@ export default function Home() {
                   ))}
                 </ul>
                 <div className="mt-5">
-                  {tier.cta ? (
+                  {tier.cta && tier.href ? (
+                    <Link
+                      href={tier.href}
+                      className="inline-block rounded-full bg-navy px-5 py-2.5 text-sm font-bold text-white hover:bg-navy-dark"
+                    >
+                      {tier.cta}
+                    </Link>
+                  ) : tier.cta ? (
                     <UpgradeButton>{tier.cta}</UpgradeButton>
                   ) : (
                     <Link
@@ -512,9 +522,11 @@ export default function Home() {
             ))}
           </div>
           <p className="mt-6 text-sm text-muted">
-            Checkout is coming soon — the paid tiers show a notice instead of
-            a payment form until Stripe is connected. Nothing is charged
-            today. Looking for deeper answers?{" "}
+            The document pack checks out through Stripe — one payment,
+            and the letters unlock in this browser. The lease review is
+            still coming soon — it shows a notice instead of a payment
+            form, and nothing is charged for it today. Looking for deeper
+            answers?{" "}
             <a
               className="font-semibold text-navy underline underline-offset-2"
               href="https://geddit.ca"

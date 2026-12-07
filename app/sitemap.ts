@@ -23,6 +23,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/landlord-checklist", priority: 0.8, changeFrequency: "monthly" },
     { path: "/inspection-report", priority: 0.8, changeFrequency: "monthly" },
     {
+      path: "/document-pack",
+      priority: 0.7,
+      changeFrequency: "monthly",
+      lastModified: "2026-12-06",
+    },
+    {
       path: "/videos",
       priority: 0.8,
       changeFrequency: "monthly",
