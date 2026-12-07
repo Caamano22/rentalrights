@@ -157,6 +157,14 @@ const FAQ: { q: string; a: string }[] = [
   },
 ];
 
+const GUIDES = [
+  {
+    href: "/rent-increase-by-province",
+    title: "Rent increases by province",
+    body: "The 2026 and 2027 limits for BC and Ontario, the notice each province requires — RTB-7 with three full months in BC, Form N1 with 90 days in Ontario — and what the maximum increase looks like in dollars on a $2,000 rent.",
+  },
+];
+
 const PRICING = [
   {
     name: "Free",
@@ -414,6 +422,39 @@ export default function Home() {
               </p>
             </details>
           ))}
+        </div>
+      </section>
+
+      {/* Guides */}
+      <section className="border-t border-line bg-white">
+        <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6">
+          <h2 className="font-display text-3xl font-bold tracking-tight text-navy">
+            Guides
+          </h2>
+          <p className="mt-2 max-w-2xl text-muted">
+            Longer reads on the questions people search for — the same rules
+            as the tools, with the detail. General information, not legal
+            advice.
+          </p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            {GUIDES.map((g) => (
+              <Link
+                key={g.href}
+                href={g.href}
+                className="group rounded-2xl border border-line bg-bg p-6 transition-colors hover:border-navy hover:bg-white"
+              >
+                <h3 className="text-lg font-bold text-navy group-hover:underline">
+                  {g.title}
+                </h3>
+                <p className="mt-1.5 text-[15px] leading-relaxed text-muted">
+                  {g.body}
+                </p>
+                <span className="mt-3 inline-block text-sm font-bold text-accent-dark">
+                  Read the guide →
+                </span>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

@@ -28,6 +28,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       lastModified: "2026-12-05",
     },
+    {
+      path: "/rent-increase-by-province",
+      priority: 0.7,
+      changeFrequency: "monthly",
+      lastModified: "2026-12-06",
+    },
   ];
 
   return routes.map(({ path, priority, changeFrequency, lastModified }) => ({
