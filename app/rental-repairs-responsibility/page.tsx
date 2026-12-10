@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PROVINCES } from "@/lib/provinces";
+import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
   title:
@@ -57,6 +58,27 @@ export default function RentalRepairsResponsibilityPage() {
         </Link>
         .
       </p>
+
+      <div className="mt-8 rounded-2xl border border-line bg-white p-5 sm:p-6">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-navy">
+          Watch: Landlord ignoring that leak?
+        </h2>
+        <div className="mx-auto mt-5 w-full max-w-[300px]">
+          <VideoPlayer
+            src="/videos/repair-request.mp4"
+            poster="/videos/repair-request-poster.jpg"
+            label="Video: Landlord ignoring that leak? Put it in writing"
+          />
+        </div>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/videos"
+            className="font-bold text-accent-dark underline underline-offset-2 hover:text-navy"
+          >
+            See all videos →
+          </Link>
+        </p>
+      </div>
 
       <div className="mt-8 grid gap-4 lg:grid-cols-2">
         {/* BC */}
