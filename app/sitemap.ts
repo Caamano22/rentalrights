@@ -58,6 +58,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       lastModified: "2026-12-07",
     },
+    {
+      path: "/rental-repairs-responsibility",
+      priority: 0.7,
+      changeFrequency: "monthly",
+      lastModified: "2026-12-09",
+    },
   ];
 
   return routes.map(({ path, priority, changeFrequency, lastModified }) => ({

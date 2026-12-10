@@ -178,6 +178,11 @@ const GUIDES = [
     title: "When a tenant stops paying rent",
     body: "The unpaid-rent notice process for landlords, step by step — BC's 10-day notice (RTB-30) with its 5-day window to pay or dispute, Ontario's Form N4 with a termination date at least 14 days out — plus the mistakes that void a notice.",
   },
+  {
+    href: "/rental-repairs-responsibility",
+    title: "Rental repairs in BC and Ontario",
+    body: "Who is responsible for what — most repairs and normal wear and tear on the landlord, basic upkeep and tenant-caused damage on the tenant — plus written requests, BC's emergency-repair steps, Ontario's Form T6, and what each side can do if the other does not act.",
+  },
 ];
 
 const PRICING = [
