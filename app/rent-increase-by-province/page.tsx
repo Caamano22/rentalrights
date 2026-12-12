@@ -37,7 +37,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "My Ontario landlord says the guideline doesn't apply to my unit. Can that be right?",
-    a: "Yes, it can. Rental units first occupied for residential purposes after November 15, 2018 are exempt from the guideline cap, so the landlord can ask for more than 1.9%. The 90-day notice on Form N1 and the once-every-12-months rule still apply to exempt units. If your unit isn't exempt, an increase above the guideline needs Landlord and Tenant Board approval — ask to see it.",
+    a: "Yes, it can. Rental units first occupied for residential purposes after November 15, 2018 are exempt from the guideline cap, so the landlord can ask for more than 1.9%. The 90-day notice on Form N2 and the once-every-12-months rule still apply to exempt units. If your unit isn't exempt, an increase above the guideline needs Landlord and Tenant Board approval — ask to see it.",
   },
   {
     q: "The amount is within the limit, but the notice was short. Do I have to pay it?",
