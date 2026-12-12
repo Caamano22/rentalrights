@@ -141,6 +141,14 @@ export default function RentIncreaseByProvincePage() {
           </p>
           <p className="mt-2">
             <Link
+              href="/bc-rent-increase-2027"
+              className="font-bold text-accent-dark underline underline-offset-2 hover:text-navy"
+            >
+              BC rent increase 2027: the 2.2% limit →
+            </Link>
+          </p>
+          <p className="mt-2">
+            <Link
               href="/checker?situation=rent"
               className="font-bold text-accent-dark underline underline-offset-2 hover:text-navy"
             >
@@ -213,6 +221,14 @@ export default function RentIncreaseByProvincePage() {
               className="font-bold text-accent-dark underline underline-offset-2 hover:text-navy"
             >
               Check an Ontario increase in the calculator →
+            </Link>
+          </p>
+          <p className="mt-2">
+            <Link
+              href="/ontario-rent-increase-2027"
+              className="font-bold text-accent-dark underline underline-offset-2 hover:text-navy"
+            >
+              Ontario rent increase 2027: the 1.9% guideline →
             </Link>
           </p>
           <p className="mt-2">

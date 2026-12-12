@@ -41,6 +41,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: "2026-12-11",
     },
     {
+      path: "/bc-rent-increase-2027",
+      priority: 0.7,
+      changeFrequency: "monthly",
+      lastModified: "2026-12-11",
+    },
+    {
+      path: "/ontario-rent-increase-2027",
+      priority: 0.7,
+      changeFrequency: "monthly",
+      lastModified: "2026-12-11",
+    },
+    {
       path: "/damage-deposit-rules",
       priority: 0.7,
       changeFrequency: "monthly",
