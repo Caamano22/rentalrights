@@ -3,7 +3,8 @@ import type { Metadata } from "next";
 import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
-  title: "Videos — rentalrights.ca",
+  alternates: { canonical: "/videos" },
+  title: "BC & Ontario Tenant and Landlord Rights Videos",
   description:
     "Short videos that explain your tenancy rights in plain language — BC and Ontario. Watch a rule in under a minute, then use the tool it points to. General information, not legal advice.",
 };

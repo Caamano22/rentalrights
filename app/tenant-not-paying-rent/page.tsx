@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { FaqSchema } from "@/components/FaqSchema";
 import { PROVINCES } from "@/lib/provinces";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/tenant-not-paying-rent" },
   title:
-    "When a tenant stops paying rent: the notice process in BC and Ontario — rentalrights.ca",
+    "Tenant Not Paying Rent in BC & Ontario: The Process",
   description:
-    "In BC, unpaid rent means a 10-day notice on form RTB-30 — the tenant has 5 days to pay in full, which cancels the notice, or dispute it, and the landlord can then use the RTB's Direct Request process. In Ontario it means a Form N4 with a termination date at least 14 days out — paying everything owed by that date voids the notice, and only the Landlord and Tenant Board can evict. The timelines, step by step, and the mistakes that void a notice. Free. General information, not legal advice.",
+    "Unpaid rent in BC means a 10-day RTB-30 notice; in Ontario, a Form N4. The pay-or-dispute windows and next steps for landlords and tenants.",
 };
 
 const FAQS: { q: string; a: string }[] = [
@@ -31,6 +33,7 @@ const FAQS: { q: string; a: string }[] = [
 export default function TenantNotPayingRentPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+      <FaqSchema faqs={FAQS} />
       <h1 className="font-display text-4xl font-bold tracking-tight text-navy">
         When a tenant stops paying rent
       </h1>

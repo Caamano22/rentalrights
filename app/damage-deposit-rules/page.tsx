@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { FaqSchema } from "@/components/FaqSchema";
 import { PROVINCES, formatMoney } from "@/lib/provinces";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/damage-deposit-rules" },
   title:
-    "Damage deposits in BC and Ontario: what landlords can and can't charge — rentalrights.ca",
+    "Damage Deposit Rules in BC & Ontario",
   description:
-    "In BC a landlord can charge a security deposit of at most half a month's rent, plus up to half a month more as a pet deposit — $1,000 each on a $2,000 rent — and must return it within 15 days of the tenancy ending and getting your forwarding address in writing. In Ontario there is no damage deposit at all: only a last month's rent deposit, which must be applied to the final month, with interest owed each year. Plus the move-in inspection rules that decide deposit claims. Free. General information, not legal advice.",
+    "BC allows a security deposit up to half a month's rent, plus up to half a month for a pet. Ontario allows no damage deposit. Limits, deadlines and refunds.",
 };
 
 const BC = PROVINCES.BC;
@@ -40,6 +42,7 @@ const FAQS: { q: string; a: string }[] = [
 export default function DamageDepositRulesPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+      <FaqSchema faqs={FAQS} />
       <h1 className="font-display text-4xl font-bold tracking-tight text-navy">
         Damage deposits in BC and Ontario
       </h1>

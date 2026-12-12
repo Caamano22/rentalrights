@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { FaqSchema } from "@/components/FaqSchema";
 import { PROVINCES } from "@/lib/provinces";
 import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/rental-repairs-responsibility" },
   title:
-    "Rental repairs in BC and Ontario: who is responsible, emergencies, and what to do if nothing happens — rentalrights.ca",
+    "Who Pays for Rental Repairs in BC & Ontario?",
   description:
-    "In BC and Ontario landlords are responsible for most repairs, normal wear and tear, and health and safety standards, while tenants handle basic upkeep and damage they, their guests, occupants or pets cause. How to request repairs in writing, how landlords should respond and document the work, BC's emergency-repair steps, Ontario's Form T6 and municipal property-standards routes, and why withholding rent is not the remedy. Free. General information, not legal advice.",
+    "Landlords handle most rental repairs and wear and tear in BC and Ontario; tenants handle basic upkeep and damage they cause. How to request, and respond.",
 };
 
 const FAQS: { q: string; a: string }[] = [
@@ -32,6 +34,7 @@ const FAQS: { q: string; a: string }[] = [
 export default function RentalRepairsResponsibilityPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+      <FaqSchema faqs={FAQS} />
       <h1 className="font-display text-4xl font-bold tracking-tight text-navy">
         Rental repairs in BC and Ontario
       </h1>

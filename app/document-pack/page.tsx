@@ -7,7 +7,8 @@ import { getEntitlements } from "@/lib/entitlements";
 import { PACK_LETTERS } from "@/lib/pack";
 
 export const metadata: Metadata = {
-  title: "Document pack — rentalrights.ca",
+  alternates: { canonical: "/document-pack" },
+  title: "Tenant Letter Templates for BC & Ontario — $15 Pack",
   description:
     "Three tenant letters with province-specific wording for BC and Ontario — the full repair request letter, a response to an eviction notice, and a deposit return demand — each with the deadline that matters and the next steps. $15 one-time. General information, not legal advice.",
 };

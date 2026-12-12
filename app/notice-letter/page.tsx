@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { RelatedLinks } from "@/components/RelatedLinks";
 import type { Metadata } from "next";
 import { NoticeLetterTool } from "@/components/NoticeLetterTool";
 import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
-  title: "Notice-letter generator — rentalrights.ca",
+  alternates: { canonical: "/notice-letter" },
+  title: "Landlord Notice Letter Generator — BC & Ontario",
   description:
     "For landlords ending a tenancy in British Columbia or Ontario. Pick the reason, fill in the blanks, and get the wording for the right official form — with the notice period and the deadline that matters. Free. General information, not legal advice.",
 };
@@ -66,6 +68,9 @@ export default function NoticeLetterPage() {
           </p>
         </div>
       </section>
+      <RelatedLinks
+        links={[{ href: "/tenant-not-paying-rent", label: "Tenant not paying rent: the notice process" }, { href: "/rent-increase-by-province", label: "Rent increase limits and notice" }, { href: "/landlord-checklist", label: "Landlord move-in & move-out checklist" }]}
+      />
     </>
   );
 }

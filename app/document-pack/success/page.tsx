@@ -5,6 +5,8 @@ import { GrantPack } from "@/components/GrantPack";
 import { getStripe, verifyPackCheckoutSession } from "@/lib/stripe";
 
 export const metadata: Metadata = {
+  // Post-checkout confirmation: never index it.
+  robots: { index: false, follow: false },
   title: "Thanks for your purchase — rentalrights.ca",
   description: "Your Document Pack purchase confirmation.",
 };

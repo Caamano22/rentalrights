@@ -5,7 +5,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
+      disallow: "/api/",
     },
-    sitemap: "https://rentalrights.ca/sitemap.xml",
+    sitemap: "https://www.rentalrights.ca/sitemap.xml",
   };
 }

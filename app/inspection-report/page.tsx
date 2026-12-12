@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { RelatedLinks } from "@/components/RelatedLinks";
 import type { Metadata } from "next";
 import { InspectionReportTool } from "@/components/InspectionReportTool";
 import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
-  title: "Condition inspection report — rentalrights.ca",
+  alternates: { canonical: "/inspection-report" },
+  title: "Move-In & Move-Out Inspection Report — BC & Ontario",
   description:
     "Move-in and move-out walkthrough report for British Columbia and Ontario. Rate every room, record meter readings, keys and alarms, and get a signed-ready report both parties keep. Free. General information, not legal advice.",
 };
@@ -39,6 +41,9 @@ export default function InspectionReportPage() {
         </div>
       </section>
       <InspectionReportTool />
+      <RelatedLinks
+        links={[{ href: "/damage-deposit-rules", label: "Damage deposit rules in BC & Ontario" }, { href: "/landlord-checklist", label: "Landlord move-in & move-out checklist" }, { href: "/checklist", label: "First apartment checklist" }]}
+      />
     </>
   );
 }

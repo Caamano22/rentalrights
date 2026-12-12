@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { RelatedLinks } from "@/components/RelatedLinks";
 import type { Metadata } from "next";
 import { ChecklistTool } from "@/components/ChecklistTool";
 import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
-  title: "First-time renter checklist — rentalrights.ca",
+  alternates: { canonical: "/checklist" },
+  title: "First Apartment Checklist for BC & Ontario Renters",
   description:
     "Everything to check before you sign your first lease, in order — the deposit, the lease, and the move-in inspection. Free. General information, not legal advice.",
 };
@@ -39,6 +41,9 @@ export default function ChecklistPage() {
         </div>
       </section>
       <ChecklistTool />
+      <RelatedLinks
+        links={[{ href: "/damage-deposit-rules", label: "Damage deposit rules in BC & Ontario" }, { href: "/inspection-report", label: "Move-in & move-out inspection report" }, { href: "/checker", label: "Tenant & landlord rights checker" }]}
+      />
     </>
   );
 }

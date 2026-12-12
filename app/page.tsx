@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { HeroPicker } from "@/components/HeroPicker";
 import { UpgradeButton } from "@/components/UpgradeButton";
@@ -12,6 +13,11 @@ import {
   SituationIcon,
 } from "@/components/icons";
 import { PROVINCES, SITUATIONS } from "@/lib/provinces";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+  title: "BC & Ontario Tenant and Landlord Rights | RentalRights",
+};
 
 const TOOLS = [
   {

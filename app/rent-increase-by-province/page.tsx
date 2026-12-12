@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { FaqSchema } from "@/components/FaqSchema";
 import { PROVINCES, formatMoney } from "@/lib/provinces";
 
 export const metadata: Metadata = {
-  title: "Rent increases by province: BC & Ontario limits — rentalrights.ca",
+  alternates: { canonical: "/rent-increase-by-province" },
+  title: "BC Rent Increase Limit 2026 & Ontario Guideline",
   description:
-    "How much can your landlord raise the rent? In BC the limit is 2.3% in 2026 and 2.2% in 2027, with 3 full months' notice on form RTB-7. In Ontario the guideline is 2.1% in 2026 and 1.9% in 2027, with 90 days' notice on form N1 — plus the exemption for units first occupied after November 15, 2018. Worked examples in dollars. Free. General information, not legal advice.",
+    "BC's rent increase limit is 2.3% in 2026 and 2.2% in 2027; Ontario's guideline is 2.1% in 2026 and 1.9% in 2027. Notice rules, forms and worked examples.",
 };
 
 const BC = PROVINCES.BC;
@@ -50,11 +52,14 @@ const FAQS: { q: string; a: string }[] = [
 export default function RentIncreaseByProvincePage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+      <FaqSchema faqs={FAQS} />
       <h1 className="font-display text-4xl font-bold tracking-tight text-navy">
         Rent increases by province
       </h1>
       <p className="mt-2 max-w-2xl text-muted">
-        Every year, each province publishes the most a landlord can raise the
+        The short answer: BC&apos;s rent increase limit is 2.3% in 2026 and
+        2.2% in 2027, and Ontario&apos;s guideline is 2.1% in 2026 and 1.9%
+        in 2027. Every year, each province publishes the most a landlord can raise the
         rent — and the limit that applies is the one for the year the increase
         takes effect, not the year the notice arrives. Both provinces covered
         here also limit increases to once every 12 months, and both require

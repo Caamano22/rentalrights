@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { FaqSchema } from "@/components/FaqSchema";
 import { PROVINCES } from "@/lib/provinces";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/landlord-entry-rules" },
   title:
-    "Landlord entry rules in BC and Ontario: notice, reasons, and what happens if they just walk in — rentalrights.ca",
+    "How Much Notice Must a Landlord Give to Enter?",
   description:
-    "In both BC and Ontario a landlord must give 24 hours' written notice before entering a rental unit. BC requires a reasonable time and a proper purpose; Ontario requires the reason, date and a time between 8 a.m. and 8 p.m. Emergencies are the exception in both provinces. What counts as a proper reason, when no notice is needed, and what tenants and landlords can do when the rules are broken. Free. General information, not legal advice.",
+    "In BC and Ontario a landlord must give 24 hours' written notice before entering a rental unit, emergencies excepted. The reasons, hours and what to do next.",
 };
 
 const BC = PROVINCES.BC;
@@ -34,6 +36,7 @@ const FAQS: { q: string; a: string }[] = [
 export default function LandlordEntryRulesPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+      <FaqSchema faqs={FAQS} />
       <h1 className="font-display text-4xl font-bold tracking-tight text-navy">
         Landlord entry rules in BC and Ontario
       </h1>

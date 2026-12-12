@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { RelatedLinks } from "@/components/RelatedLinks";
 import type { Metadata } from "next";
 import { LetterTool } from "@/components/LetterTool";
 import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
-  title: "Repair-request letter — rentalrights.ca",
+  alternates: { canonical: "/letter" },
+  title: "Repair Request Letter to Landlord — Free, BC & Ontario",
   description:
     "Write a dated repair-request letter to your landlord — what's broken, when you reported it, and the paper trail if it reaches the tribunal. Free. General information, not legal advice.",
 };
@@ -39,6 +41,9 @@ export default function LetterPage() {
         </div>
       </section>
       <LetterTool />
+      <RelatedLinks
+        links={[{ href: "/rental-repairs-responsibility", label: "Who pays for rental repairs in BC & Ontario?" }, { href: "/landlord-entry-rules", label: "Landlord entry rules" }, { href: "/document-pack", label: "Tenant letter templates — the $15 document pack" }]}
+      />
     </>
   );
 }

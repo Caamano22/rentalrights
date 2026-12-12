@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import Link from "next/link";
+import { RelatedLinks } from "@/components/RelatedLinks";
 import type { Metadata } from "next";
 import { CheckerTool } from "@/components/CheckerTool";
 import { VideoPlayer } from "@/components/VideoPlayer";
@@ -10,7 +11,8 @@ import {
 } from "@/lib/provinces";
 
 export const metadata: Metadata = {
-  title: "Rights checker — rentalrights.ca",
+  alternates: { canonical: "/checker" },
+  title: "Tenant & Landlord Rights Checker — BC & Ontario",
   description:
     "Pick your province and situation — rent increase, eviction notice, repairs, deposit, landlord entry, or breaking a lease — and get the rule in plain language, the deadline that matters, and what to do today. Free. General information, not legal advice.",
 };
@@ -107,6 +109,9 @@ export default function CheckerPage({
           </p>
         </div>
       </section>
+      <RelatedLinks
+        links={[{ href: "/rent-increase-by-province", label: "BC rent increase limit 2026 & Ontario guideline" }, { href: "/damage-deposit-rules", label: "Damage deposit rules in BC & Ontario" }, { href: "/landlord-entry-rules", label: "How much notice must a landlord give to enter?" }, { href: "/tenant-not-paying-rent", label: "Tenant not paying rent: the notice process" }]}
+      />
     </>
   );
 }

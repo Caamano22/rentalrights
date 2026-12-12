@@ -19,9 +19,9 @@ export const metadata: Metadata = {
   title: "rentalrights.ca — Know your rights. Know your next step.",
   description:
     "Plain-language tenancy tools for British Columbia and Ontario: check your rights, calculate a rent increase, write a repair-request letter, and prepare to rent. General information, not legal advice. Free to use.",
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://rentalrights.ca",
-  ),
+  // www is the canonical host (the apex 308-redirects to it); hard-coded
+  // so canonicals never resolve against the redirecting apex.
+  metadataBase: new URL("https://www.rentalrights.ca"),
   openGraph: {
     title: "rentalrights.ca — Know your rights. Know your next step.",
     description:

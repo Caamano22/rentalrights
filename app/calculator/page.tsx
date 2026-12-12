@@ -1,14 +1,16 @@
 import { Suspense } from "react";
 import Link from "next/link";
+import { RelatedLinks } from "@/components/RelatedLinks";
 import type { Metadata } from "next";
 import { CalculatorTool } from "@/components/CalculatorTool";
 import { VideoPlayer } from "@/components/VideoPlayer";
 import type { ProvinceId } from "@/lib/provinces";
 
 export const metadata: Metadata = {
-  title: "Rent-increase calculator — rentalrights.ca",
+  alternates: { canonical: "/calculator" },
+  title: "BC & Ontario Rent Increase Calculator 2026",
   description:
-    "Check a rent increase against your province's published limit — as a tenant checking what you've been asked to pay, or as a landlord checking what you plan to charge. Free. General information, not legal advice.",
+    "Check a rent increase against the limit — BC 2.3% in 2026, Ontario's guideline 2.1% — as a tenant checking a notice or a landlord setting the amount. Free.",
 };
 
 async function CalculatorLoader({
@@ -90,6 +92,9 @@ export default function CalculatorPage({
           </p>
         </div>
       </section>
+      <RelatedLinks
+        links={[{ href: "/rent-increase-by-province", label: "BC rent increase limit 2026 & Ontario guideline" }, { href: "/checker", label: "Tenant & landlord rights checker" }, { href: "/notice-letter", label: "Landlord notice letter generator" }]}
+      />
     </>
   );
 }
