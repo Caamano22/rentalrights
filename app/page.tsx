@@ -560,7 +560,7 @@ export default function Home() {
             answers?{" "}
             <a
               className="font-semibold text-navy underline underline-offset-2"
-              href="https://geddit.ca"
+              href="https://www.geddit.ca"
               target="_blank"
               rel="noreferrer"
             >

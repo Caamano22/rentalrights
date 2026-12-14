@@ -33,7 +33,7 @@ export function Footer() {
           rentalrights.ca is a tool, not a blog.{" "}
           <a
             className="font-semibold text-navy underline underline-offset-2"
-            href="https://geddit.ca"
+            href="https://www.geddit.ca"
             target="_blank"
             rel="noreferrer"
           >
@@ -48,25 +48,25 @@ export function Footer() {
           </p>
           <ul className="mt-3 grid gap-3 sm:grid-cols-2">
             <li>
-              <a className="font-semibold text-navy underline underline-offset-2" href="https://geddit.ca" target="_blank" rel="noreferrer">
+              <a className="font-semibold text-navy underline underline-offset-2" href="https://www.geddit.ca" target="_blank" rel="noreferrer">
                 Geddit
               </a>
               <span className="block text-sm text-muted">Got a problem? Get a plan — everyday problems in BC, sorted step by step.</span>
             </li>
             <li>
-              <a className="font-semibold text-navy underline underline-offset-2" href="https://askemall.com" target="_blank" rel="noreferrer">
+              <a className="font-semibold text-navy underline underline-offset-2" href="https://www.askemall.com" target="_blank" rel="noreferrer">
                 AskEmAll
               </a>
               <span className="block text-sm text-muted">One question, several AI answers side by side.</span>
             </li>
             <li>
-              <a className="font-semibold text-navy underline underline-offset-2" href="https://stratarights.ca" target="_blank" rel="noreferrer">
+              <a className="font-semibold text-navy underline underline-offset-2" href="https://www.stratarights.ca" target="_blank" rel="noreferrer">
                 StrataRights
               </a>
               <span className="block text-sm text-muted">Strata and condo tools for BC and Ontario owners and councils.</span>
             </li>
             <li>
-              <a className="font-semibold text-navy underline underline-offset-2" href="https://travelrights.ca" target="_blank" rel="noreferrer">
+              <a className="font-semibold text-navy underline underline-offset-2" href="https://www.travelrights.ca" target="_blank" rel="noreferrer">
                 TravelRights
               </a>
               <span className="block text-sm text-muted">Travel problems solved — flights, passports, cruises and rail.</span>
