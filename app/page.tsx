@@ -170,6 +170,16 @@ const GUIDES = [
     body: "The 2026 and 2027 limits for BC and Ontario, the notice each province requires — RTB-7 with three full months in BC, Form N1 with 90 days in Ontario — and what the maximum increase looks like in dollars on a $2,000 rent.",
   },
   {
+    href: "/bc-rent-increase-2027",
+    title: "BC rent increase 2027: the 2.2% limit",
+    body: "British Columbia's 2027 rent increase limit is 2.2% for residential tenancies — three full months' notice on form RTB-7, once every 12 months, no rounding up — with dollar examples and the additional-increase process, for tenants checking a notice and landlords preparing one.",
+  },
+  {
+    href: "/ontario-rent-increase-2027",
+    title: "Ontario rent increase 2027: the 1.9% guideline",
+    body: "Ontario's 2027 rent increase guideline is 1.9% for most tenants without Landlord and Tenant Board approval — 90 days' notice on Form N1, Form N2 for exempt units, the November 15, 2018 exemption and above-guideline increases — with dollar examples.",
+  },
+  {
     href: "/damage-deposit-rules",
     title: "Damage deposits in BC and Ontario",
     body: "What landlords can and can't charge at move-in — in BC a security deposit of at most half a month's rent plus up to half a month more as a pet deposit, in Ontario no damage deposit at all, just a last month's rent deposit — and how the move-in inspection decides claims when the tenancy ends.",
